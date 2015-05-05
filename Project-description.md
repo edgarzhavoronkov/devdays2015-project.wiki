@@ -15,3 +15,21 @@
 * "Махание руками" робота
 * "Моргание глазами"
 * (Опционально) возможность передвигаться вперед-назад
+
+## Электрическая схема
+
+![Imgur](http://i.imgur.com/9TYnp2c.png)
+
+## BOM:
+
+- Контроллер - Arduino Uno - [datsheet](http://lib.chipdip.ru/882/DOC000882846.pdf)
+- Сервоприводы Tower Pro MG90S - 3 шт. (руки, голова) - [datasheet] (http://www.electronicoscaldas.com/datasheet/MG90S_Tower-Pro.pdf)
+- DC-моторы MOT3N 12V - 2 шт. (ноги) - [datasheet] (http://lib.chipdip.ru/052/DOC000052103.pdf)
+- Драйвер мотора L293D - 1 шт. - [datasheet](http://lib.chipdip.ru/222/DOC000222839.pdf)
+- Светодиоды АЛ307БМ - 2 шт. (глаза) - [datasheet] (http://lib.chipdip.ru/159/DOC000159339.pdf)
+- Bluetooth-модуль HC-06 - 1 шт. - [datasheet] (http://www.rcscomponents.kiev.ua/datasheets/hc_hc-05-user-instructions-bluetooth.pdf)
+- Резисторы CF-100 (С1-4) 1 Вт 680 Ом - 2 шт. - [datasheet] (http://lib.chipdip.ru/056/DOC000056035.pdf)
+- Источники питания 5V
+- Макетная плата
+- Гофрокартон (расчертить, вырезать и склеить тело робота)
+- Провода
